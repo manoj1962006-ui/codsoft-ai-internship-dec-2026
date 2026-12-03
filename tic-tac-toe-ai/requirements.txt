@@ -1,0 +1,5 @@
+# No external dependencies — standard library only (Python 3).
+# tic_tac_toe.py uses argparse, sys and time; gui.py uses tkinter,
+# which is bundled with Python — all in the Python standard library.
+# Nothing to install: just run `python tic_tac_toe.py` (terminal)
+# or `python gui.py` (graphical window).

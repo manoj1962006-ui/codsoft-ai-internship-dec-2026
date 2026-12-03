@@ -1,0 +1,4 @@
+# No third-party packages are required.
+# This chatbot uses only the Python standard library:
+#   re, random, datetime
+# Just run:  python chatbot.py
